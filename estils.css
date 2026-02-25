@@ -1,0 +1,77 @@
+html{
+    background-color: aqua;
+    font-family: Arial;
+}
+
+h1{
+    background-color: blue;
+    color: red;
+    padding: 20px;
+    border: solid 3px maroon;
+    margin: 10px auto;
+    width: 50%;
+    text-align: center;
+}
+
+#cap{
+    background-color: blue;
+    color: yellow;
+    padding: 20px;
+    border: solid 3px maroon;
+    margin: 10px auto;
+    width: 50%;
+    text-align: center;
+    background-image: url('./img/cesped.jpg'), url('./img/cesped.jpg'), url(./img/cesped.jpg);
+    background-size: 5%,5%,5%;
+    background-position: left,right,center;
+    background-repeat: repeat-y,repeat-y,repeat-y;
+}
+#principal{
+    background-color: rebeccapurple;
+    color: yellow;
+    padding: 20px;
+    border: solid 3px maroon;
+    margin: 10px auto;
+    width: 50%;
+    text-align: center;
+    background-image: url('./img/mar.jpg');
+    background-size: 40%;
+    background-repeat: repeat-x;
+}
+
+#principal #lista{
+    background-color: darkblue;
+    color: white;;
+    padding: 20px;
+    border: solid 3px red;
+    margin: 10px auto;
+    width: 50%;
+    text-align: center;
+    list-style-position: inside;
+}
+
+#peu{
+    background-color: red;
+    color: blue;
+    padding: 20px;
+    border: solid 3px maroon;
+    margin: 10px auto;
+    width: 50%;
+    text-align: center;
+}
+
+.textpeu{
+    background-color: blue;
+    color: red;
+    padding: 20px;
+    border: solid 3px maroon;
+    margin: 10px auto;
+    width: 50%;
+    text-align: center;
+}
+
+.imatgePortada{
+    width: 50%;
+    display: block;
+    margin: 10px auto;
+}
